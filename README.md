@@ -4,7 +4,7 @@ Web animada sobre **Grand Theft Auto VI** hecha con **HTML y CSS puro**: tarjeta
 
 **🔗 Web en directo: [raulo9.github.io/web-animada-gta-vi](https://raulo9.github.io/web-animada-gta-vi/)**
 
-Proyecto de clase de 2.º DAW (entregable del tema 7: animaciones y transformaciones con CSS).
+Proyecto de la asignatura de **Diseño de Interfaces Web** (2.º DAW).
 
 ## Páginas
 
